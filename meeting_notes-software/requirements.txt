@@ -1,0 +1,9 @@
+gpiozero>=2.0.1
+lgpio>=0.2.2.0; sys_platform == 'linux'
+luma-oled>=3.15.0
+markdown>=3.10.2
+mistralai>=2.4.13,<3
+pillow>=10.1
+python-dotenv>=1.2.2
+smbus2>=0.5.0
+tenacity>=9.1.4

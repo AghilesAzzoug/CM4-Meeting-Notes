@@ -1,0 +1,57 @@
+﻿Reference,Qty,Value,Footprint,Datasheet,Description,MPN,Manufacturer
+Brd1,1,SSD1306,SSD1306-oled:128x64OLED,https://joy-it.net/en/products/SBC-OLED01,"SSD1306 0.96 inch 128x64 OLED display module, I2C (from https://github.com/V01Ddev/kicad-ssd1306-oled-library)",SBC-OLED01,Joy-IT
+C1,1,22uF,Capacitor_SMD:C_0805_2012Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C2012X5R1C226M125AC,,C2012X5R1C226M125AC,TDK
+C2,1,0.1uF,Capacitor_SMD:C_0603_1608Metric,https://search.kemet.com/download/specsheet/C0603C104K3RACTU,,C0603C104K3RACTU,KEMET
+C3,1,1u,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1E105K080AB,,C1608X7R1E105K080AB,TDK
+C4,1,10u,Capacitor_SMD:C_0805_2012Metric,https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf,,GRM21BR71A106KA73L,Murata
+C5,1,10u,Capacitor_SMD:C_0805_2012Metric,https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf,,GRM21BR71A106KA73L,Murata
+C6,1,47n,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H473K080AA,,C1608X7R1H473K080AA,TDK
+C7,1,4.7u,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X5R1C475K080AC,,C1608X5R1C475K080AC,TDK
+C8,1,22u,Capacitor_SMD:C_1210_3225Metric,https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do,"22 uF, 10%, 25 V, X7R, 1210",CL32B226KAJNNNE,Samsung Electro-Mechanics
+C9,1,10u,Capacitor_SMD:C_0805_2012Metric,https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf,,GRM21BR71A106KA73L,Murata
+C10,1,22u,Capacitor_SMD:C_1210_3225Metric,https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do,"22 uF, 10%, 25 V, X7R, 1210",CL32B226KAJNNNE,Samsung Electro-Mechanics
+C11,1,10u,Capacitor_SMD:C_0805_2012Metric,https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf,,GRM21BR71A106KA73L,Murata
+C12,1,22u,Capacitor_SMD:C_1210_3225Metric,https://product.samsungsem.com/mlcc/CL32B226KAJNNN.do,"22 uF, 10%, 25 V, X7R, 1210",CL32B226KAJNNNE,Samsung Electro-Mechanics
+C13,1,10 uF,Capacitor_SMD:C_0805_2012Metric,https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM21BR71A106KA73-01.pdf,,GRM21BR71A106KA73L,Murata
+C14,1,100 nF,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H104K080AA,"Unpolarized capacitor, small symbol",C1608X7R1H104K080AA,TDK
+C15,1,100 nF,Capacitor_SMD:C_0603_1608Metric,https://product.tdk.com/en/search/capacitor/ceramic/mlcc/info?part_no=C1608X7R1H104K080AA,"Unpolarized capacitor, small symbol",C1608X7R1H104K080AA,TDK
+CR1,1,SMBJ5.0A-TR,SMBJ50ATR:SMBJ5.0A-TR,https://www.st.com/resource/en/datasheet/smbj58a.pdf,,SMBJ5.0A-TR,STMicroelectronics
+D1,1,LED Green,LED_SMD:LED_0603_1608Metric,https://optoelectronics.liteon.com/upload/download/DS22-2000-074/LTST-C190KGKT.PDF,,LTST-C190KGKT,Lite-On
+D2,1,LED Red,LED_SMD:LED_0603_1608Metric,https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.PDF,,LTST-C190KRKT,Lite-On
+D3,1,GREEN,LED_SMD:LED_0603_1608Metric,https://optoelectronics.liteon.com/upload/download/DS22-2000-074/LTST-C190KGKT.PDF,,LTST-C190KGKT,Lite-On
+D4,1,RED,LED_SMD:LED_0603_1608Metric,https://optoelectronics.liteon.com/upload/download/DS-22-99-0151/LTST-C190KRKT.PDF,,LTST-C190KRKT,Lite-On
+J1,1,436500215,Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical,https://www.molex.com/en-us/products/part-detail-pdf/436500215?display=pdf,,0436500215,Molex
+J2,1,TYPE-C-31-M-17,meeting_notes:USB_C_HRO_TYPE_C_31_M_17,https://datasheet.lcsc.com/datasheet/pdf/26d9c5bff410f020782d77a1fd4062b2.pdf?productCode=C283540,"USB-C power-only receptacle, six contacts, HRO TYPE-C-31-M-17",TYPE-C-31-M-17,Korean Hroparts Elec
+J3,1,MSD-4-A,MSD-4-A:CUI_MSD-4-A,https://www.sameskydevices.com/product/resource/msd-4-a.pdf,,MSD-4-A,Same Sky
+L1,1,1 uH,meeting_notes:L_TDK_SPM6530T,https://product.tdk.com/en/search/inductor/inductor/smd/info?part_no=SPM6530T-1R0M120,,SPM6530T-1R0M120,TDK
+L2,1,1 μ,SPM5020T-1R0M-LR:IND_SPM5020T-1R0M-LR,https://product.tdk.com/info/en/catalog/datasheets/inductor_commercial_power_spm5020-lr_en.pdf,,SPM5020T-1R0M-LR,TDK
+MK1,1,ICS-43434,Sensor_Audio:InvenSense_ICS-43434-6_3.5x2.65mm,https://invensense.tdk.com/wp-content/uploads/2016/02/DS-000069-ICS-43434-v1.2.pdf,,ICS-43434,TDK InvenSense
+Module1,2,ComputeModule4-CM4,CM4IO:Raspberry-Pi-4-Compute-Module,https://www.hirose.com/en/product/p/CL0684-4033-4-51,Connectors,DF40C-100DS-0.4V(51),Hirose
+R1,1,10K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-0710KL,Yageo
+R2,1,10K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-0710KL,Yageo
+R3,1,1k,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-071KL,Yageo
+R4,1,1k,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-071KL,Yageo
+R5,1,10K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-0710KL,Yageo
+R6,1,5.1k,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-075K1L,Yageo
+R7,1,5.1k,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-075K1L,Yageo
+R8,1,180,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-07180RL,Yageo
+R9,1,510,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-07510RL,Yageo
+R10,1,1M,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-071ML,Yageo
+R11,1,1K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-071KL,Yageo
+R12,1,1K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-071KL,Yageo
+R13,1,10K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-0710KL,Yageo
+R14,1,10K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-0710KL,Yageo
+R15,1,10K,Resistor_SMD:R_0603_1608Metric,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,,RC0603FR-0710KL,Yageo
+R16,1,100K,Resistor_SMD:R_0603_1608Metric,https://www.vishay.com/docs/20035/dcrcwe3.pdf,,CRCW0603100KFKEA,Vishay
+S1,1,JS102011SCQN,meeting_notes:SW_SPDT_CK_JS102011SCQN,https://www.littelfuse.com/assetdocs/littelfuse-c-k-slide-js-series-datasheet?assetguid=aba42b08-0d2c-423b-813d-a2faa5a3bb14,"Top-actuated SPDT ON-ON slide switch, 0.3 A / 6 V",JS102011SCQN,C&K
+SW1,1,SW_Push,Button_Switch_SMD:SW_SPST_TL3305A,https://www.e-switch.com/wp-content/uploads/2022/06/TL3305.pdf,"Push button switch, generic, two pins",TL3305AF160QG,E-Switch
+TP1,1,TP_I2C_SDA,TestPoint:TestPoint_Keystone_5000-5004_Miniature,https://www.keyelco.com/userAssets/file/K75p62.pdf,test point,5002,Keystone Electronics
+TP2,1,TP_I2C_SCL,TestPoint:TestPoint_Keystone_5000-5004_Miniature,https://www.keyelco.com/userAssets/file/K75p62.pdf,test point,5002,Keystone Electronics
+TP3,1,TP_BAT,TestPoint:TestPoint_Keystone_5000-5004_Miniature,https://www.keyelco.com/userAssets/file/K75p62.pdf,test point,5000,Keystone Electronics
+TP4,1,TP_VBUS,TestPoint:TestPoint_Keystone_5000-5004_Miniature,https://www.keyelco.com/userAssets/file/K75p62.pdf,test point,5000,Keystone Electronics
+TP5,1,TP_SYS,TestPoint:TestPoint_Keystone_5000-5004_Miniature,https://www.keyelco.com/userAssets/file/K75p62.pdf,test point,5000,Keystone Electronics
+TP6,1,TP_5V,TestPoint:TestPoint_Keystone_5000-5004_Miniature,https://www.keyelco.com/userAssets/file/K75p62.pdf,test point,5000,Keystone Electronics
+U1,1,74LVC1G07SE-7,Package_TO_SOT_SMD:SOT-353_SC-70-5,https://www.diodes.com/assets/Datasheets/74LVC1G07.pdf,,74LVC1G07SE-7,Diodes Incorporated
+U2,1,MAX17048G+T10,MAX17048G_T10:SON50P200X200X80-9N,https://www.analog.com/media/en/technical-documentation/data-sheets/MAX17048-MAX17049.pdf,,MAX17048G+T10,Analog Devices
+U3,1,TPS61235PRWLR,TPS61235PRWLR:TPS61235PRWLR,https://www.ti.com/lit/ds/symlink/tps61235p.pdf,,TPS61235PRWLR,Texas Instruments
+U4,1,BQ25616RTWR,BQ25616RTWT:QFN50P400X400X80-25N,https://www.ti.com/lit/ds/symlink/bq25616.pdf,,BQ25616RTWR,Texas Instruments

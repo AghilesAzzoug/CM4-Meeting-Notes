@@ -1,0 +1,15 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+.direnv/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,24 @@
+# KiCad preferences, locks, and cache
+*.kicad_prl
+~*.lck
+fp-info-cache
+
+# Backups and autosaves
+*-backups/
+_autosave-*
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.tmp
+*~
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# Working exports
+*.net
+*.dsn
+*.ses

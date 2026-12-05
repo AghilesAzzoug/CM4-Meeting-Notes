@@ -1,0 +1,25 @@
+# Template: rendered with this checkout's actual path and user by setup.sh.
+[Unit]
+Description=CM4 meeting_notes meeting recorder
+After=sound.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@SERVICE_USER@
+SupplementaryGroups=audio gpio i2c
+WorkingDirectory=@PROJECT_DIR@
+ExecStart="@PROJECT_DIR@/.venv/bin/python" "@PROJECT_DIR@/main.py"
+EnvironmentFile=-@PROJECT_DIR@/.env
+Environment=GPIOZERO_PIN_FACTORY=lgpio
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=5
+# Let main.py stop arecord with SIGINT and finalize the WAV before group cleanup.
+KillMode=mixed
+TimeoutStopSec=20
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
